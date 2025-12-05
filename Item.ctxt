@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Item
+comment1.params=
+comment1.target=Item()
+comment2.params=
+comment2.target=int\ getID()
+comment3.params=
+comment3.target=void\ reset()
+comment4.params=
+comment4.target=int\ hashCode()
+comment5.params=ob
+comment5.target=boolean\ equals(java.lang.Object)
+numComments=6

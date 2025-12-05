@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=Scheduling
+comment1.params=facility\ processes
+comment1.target=java.util.Map\ getScheduling(Anlage,\ java.util.List)
+numComments=2

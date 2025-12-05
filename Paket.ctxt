@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Paket
+comment1.params=dieItems\ nr
+comment1.target=Paket(java.util.Set,\ int)
+comment2.params=
+comment2.target=java.util.Set\ getItems()
+comment3.params=
+comment3.target=int\ getNr()
+numComments=4

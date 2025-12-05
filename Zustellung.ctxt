@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Zustellung
+comment1.params=p
+comment1.target=void\ sende(Paket)
+comment2.params=
+comment2.target=java.util.ArrayList\ versandt()
+comment3.params=
+comment3.target=void\ reset()
+numComments=4

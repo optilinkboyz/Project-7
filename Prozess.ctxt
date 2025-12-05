@@ -1,0 +1,9 @@
+#BlueJ class context
+comment0.target=Prozess
+comment1.params=b
+comment1.target=Prozess(java.lang.String)
+comment2.params=ob
+comment2.target=boolean\ equals(java.lang.Object)
+comment3.params=
+comment3.target=int\ hashCode()
+numComments=4

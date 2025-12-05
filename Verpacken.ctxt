@@ -1,0 +1,5 @@
+#BlueJ class context
+comment0.target=Verpacken
+comment1.params=items\ packingList
+comment1.target=java.util.Map\ verpacke(java.util.List,\ java.util.List)
+numComments=2
